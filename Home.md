@@ -4,4 +4,3 @@ This is a portable package of scripts and fortran programs that have been design
 
 The WAVEWATCH III<sup>&reg;</sup> code is also on github and can be found at https://github.com/NOAA-EMC/WW3
 
-Gridgen Code Manager: Ali.Abdolali@noaa.gov
